@@ -8,9 +8,9 @@ The current version of _org.bytemechanics.commons.string.GenericTextParser_ brin
 * _java.lang.Double_
 * _java.math.BigDecimal(with format "#,##0.0#")_
 * _java.lang.String_
-* _java.time.LocalTime(with _java.time.DateTimeFormatter.ISO_TIME_ format)
-* _java.time.LocalDate(with _java.time.DateTimeFormatter.ISO_DATE_ format)
-* _java.time.LocalDateTime(with _java.time.DateTimeFormatter.ISO_DATE_TIME_ format)
+* _java.time.LocalTime_ (with _java.time.DateTimeFormatter.ISO_TIME_ format)
+* _java.time.LocalDate_ (with _java.time.DateTimeFormatter.ISO_DATE_ format)
+* _java.time.LocalDateTime_ (with _java.time.DateTimeFormatter.ISO_DATE_TIME_ format)
 * _java.lang.Enum_
 * _java.nio.file.Path_
 
