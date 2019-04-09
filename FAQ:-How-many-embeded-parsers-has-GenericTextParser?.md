@@ -1,4 +1,4 @@
-The current version of _org.bytemechanics.commons.string.GenericTextParserbrings_ the following embedded parsers:
+The current version of _org.bytemechanics.commons.string.GenericTextParser_ brings the following embedded parsers:
 * _java.lang.Boolean_
 * _java.lang.Character_
 * _java.lang.Short_
