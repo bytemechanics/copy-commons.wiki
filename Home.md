@@ -9,12 +9,12 @@ Base project to copy sources to the other projects in order to have a single pla
 ## Motivation
 As bytemechanics libraries has the objective to create standalone and short libraries some classes are repackaged in order to have the source centralized but avoiding classpath collisions
 
+## Requirements
+JDK8+
+
 ## Quick start
 (Please read our [Javadoc](https://copy-commons.bytemechanics.org/javadoc/index.html) for further information)
 _**IMPORTANT NOTE: We strongly recommends to use as dependency only in final projects to avoid dependency hell when someone use your library/framework**_
-
-## Requirements
-JDK8+
 
 1. First of all include the Jar file in your compile and execution classpath.
 
